@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharshana EV | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    color:#fff;
+    line-height:1.7;
+}
+
+/* SMALL PROFESSIONAL HEADER */
+header{
+    padding:35px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#1b1b3a,#302b63);
+    box-shadow:0 8px 25px rgba(0,0,0,0.6);
+}
+
+header h1{
+    font-size:2.2rem;
+    color:#ff7bff;
+    margin-bottom:6px;
+}
+
+header p{
+    font-size:1rem;
+    color:#e0d9ff;
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    padding:12px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    z-index:1000;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    font-size:0.95rem;
+}
+
+nav a:hover{
+    color:#ff7bff;
+}
+
+/* SECTIONS */
+section{
+    width:85%;
+    max-width:950px;
+    margin:40px auto;
+    padding:28px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(14px);
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.6);
+    opacity:0;
+    transform:translateY(30px);
+    transition:all 0.7s ease;
+}
+
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+h2{
+    margin-bottom:14px;
+    color:#ff7bff;
+    border-bottom:2px solid #ff7bff;
+    padding-bottom:6px;
+}
+
+/* SKILLS */
+.skills-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:linear-gradient(135deg,#ff7bff,#7f00ff);
+    padding:7px 16px;
+    border-radius:20px;
+    font-size:0.9rem;
+    font-weight:600;
+    transition:transform 0.3s;
+}
+
+.skill:hover{
+    transform:scale(1.08);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#dcd6ff;
+    font-size:0.9rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    header h1{
+        font-size:1.8rem;
+    }
+    section{
+        width:92%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Dharshana EV</h1>
+    <p>II Year B.Tech – Artificial Intelligence & Data Science</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#internship">Internship</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Dharshana EV, a passionate AI & Data Science student from
+        K S Rangasamy College of Technology. I am interested in data analytics
+        and programming, and currently enhancing my skills through an online
+        internship in Python-based data analytics.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li><strong>B.Tech (AI & DS)</strong> – K S Rangasamy College of Technology (II Year)</li>
+        <li><strong>Schooling</strong> – Christhu Jyothi Matric Hr. Sec. School</li>
+        <li><strong>12th Mark:</strong> 550</li>
+        <li><strong>10th Mark:</strong> 474</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <div class="skill">Java (Basic)</div>
+        <div class="skill">C Language</div>
+        <div class="skill">Python</div>
+        <div class="skill">Data Analytics</div>
+    </div>
+</section>
+
+<section id="internship">
+    <h2>Internship</h2>
+    <p>
+        Currently pursuing an online internship in
+        <strong>Data Analytics using Python</strong>,
+        gaining hands-on experience with data analysis and visualization.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> evdharshana06@gmail.com</p>
+    <p><strong>Phone:</strong> 9894363009</p>
+</section>
+
+<footer>
+    © 2026 Dharshana EV | Portfolio
+</footer>
+
+<script>
+/* Scroll Animation */
+const sections = document.querySelectorAll("section");
+window.addEventListener("scroll",()=>{
+    const trigger = window.innerHeight * 0.85;
+    sections.forEach(sec=>{
+        if(sec.getBoundingClientRect().top < trigger){
+            sec.classList.add("show");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
